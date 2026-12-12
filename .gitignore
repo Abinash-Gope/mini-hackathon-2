@@ -22,3 +22,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.gsap_portfolio_hackathon_roadmap.md
