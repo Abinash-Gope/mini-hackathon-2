@@ -13,6 +13,8 @@ const Hero = () => {
             <span className="hero-line block">
               Hi, I'm <span>Abinash</span>.
             </span>
+          </div>
+          <div className="overflow-hidden">
             <span className="hero-line block">
               I build fast, interactive web apps.
             </span>

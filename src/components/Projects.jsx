@@ -1,30 +1,36 @@
 import React from "react";
+import omnidriveImg from "../assets/ProjectPic/OmnidriveAi.png";
+import playPartyImg from "../assets/ProjectPic/PlayParty.png"
+import girigoImg from "../assets/ProjectPic/Girigo.png"
 
 const Projects = () => {
   const projects = [
     {
-      title: "Project One",
+      title: "Omnidrive Ai",
+      image: omnidriveImg,
       description:
-        "Short 1–2 sentence summary of what it does and the problem it solves.",
-      tags: ["React", "Tailwind", "GSAP"],
-      liveUrl: "https://...",
-      githubUrl: "https://github.com/...",
+        "Cloud-native intelligent drive platform featuring AI vision tagging, adaptive video transcoding, resumable chunked uploads, and zero-knowledge encrypted vault.",
+      tags: ["React", "Tailwind", "AWS"],
+      liveUrl: "https://omnidriveai.com",
+      githubUrl: "https://github.com/Abinash-Gope/omnidrive-ai-public",
     },
     {
-      title: "Project Two",
+      title: "PlayParty",
+      image: playPartyImg,
       description:
-        "Short 1–2 sentence summary of what it does and the problem it solves.",
-      tags: ["React", "Tailwind", "GSAP"],
-      liveUrl: "https://...",
-      githubUrl: "https://github.com/...",
+        "A real-time collaborative video-watching application built with React, TypeScript, and Supabase. Syncs playback states (play/pause/seek) and live chat across peers using WebSockets.",
+      tags: ["React.ts", "Tailwind", "Supabase"],
+      liveUrl: "https://playparty.vercel.app",
+      githubUrl: "https://github.com/Abinash-Gope/PlayParty",
     },
     {
-      title: "Project Three",
+      title: "Girigo",
+      image: girigoImg,
       description:
-        "Short 1–2 sentence summary of what it does and the problem it solves.",
-      tags: ["React", "Tailwind", "GSAP"],
-      liveUrl: "https://...",
-      githubUrl: "https://github.com/...",
+        "A psychological horror app masquerading as a wish-granting ritual. Submit your desire, start the 24-hour curse, and try to survive the countdown.",
+      tags: ["React Native", "Expo", "Tailwind"],
+      liveUrl: "https://github.com/Abinash-Gope/Girigo/releases",
+      githubUrl: "https://github.com/Abinash-Gope/Girigo",
     },
   ];
 
@@ -44,8 +50,16 @@ const Projects = () => {
               className="project-card flex flex-col justify-between rounded-2xl border border-border bg-surface p-6 hover:border-accent/50 transition-colors"
             >
               <div>
-                <div className="h-40 rounded-xl border border-border bg-bg mb-5 flex items-center justify-center font-mono text-xs text-muted">
-                  {project.title}
+                <div className="overflow-hidden h-40 rounded-xl border border-border bg-bg mb-5 flex items-center justify-center font-mono text-xs text-muted">
+                  {project.image ? (
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="w-full h-full object-cover object-top"
+                    />
+                  ) : (
+                    project.title
+                  )}
                 </div>
                 <h3 className="text-lg font-semibold text-white">
                   {project.title}
