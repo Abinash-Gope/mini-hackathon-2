@@ -1,16 +1,29 @@
-# React + Vite
+# Abinash — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dark, minimal developer portfolio built with **React**, **Tailwind CSS v4**, and **GSAP** for the Mini Hackathon Round 2 challenge.
 
-Currently, two official plugins are available:
+## Live Demo
+- **Live Site:** https://your-vercel-link.vercel.app
+- **GitHub Repo:** https://github.com/Abinash-Gope/mini-hackathon-2
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Frontend:** React 19, Vite
+- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)
+- **Animations:** GSAP (`gsap.timeline`, `ScrollTrigger`, `@gsap/react` `useGSAP`)
 
-## React Compiler
+## Features & Animations
+- Sequential Navbar & Hero entrance animation using `gsap.timeline()` and masked `.hero-line` reveals
+- Scroll-triggered staggered reveals for About, Skills, Projects, and Footer sections
+- Scroll-scrubbed vertical progress line in the Education timeline (`scrub: true`)
+- Responsive dark-mode layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run Locally
+\`\`\`bash
+git clone https://github.com/Abinash-Gope/mini-hackathon-2.git
+cd portfolio
+npm install
+npm run dev
+\`\`\`
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Author
+- **Abinash** — [GitHub](https://github.com/Abinash-Gope) · [LinkedIn](https://linkedin.com/in/your-handle)
